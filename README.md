@@ -1,33 +1,129 @@
-<h1 align="center">Hi 👋, I'm Ashwin Mehta</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+# 👋 Hi, I'm Ashwin Mehta
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ashwinmehta107&label=Profile%20views&color=0e75b6&style=flat" alt="ashwinmehta107" /> </p>
+<h3 align="center">🚀 MERN Stack Developer | Next.js Developer | Software Engineer</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ashwinmehta107" alt="ashwinmehta107" /></a> </p>
-
-- 🔭 I’m currently working on [Prescripto Doctor App](https://github.com/AshwinMehta107/Dr-Prescripto-using-MERN-Stack)
-
-- 🌱 I’m currently learning **Next.js and TypeScript.js**
-
-- 👨‍💻 All of my projects are available at [https://www.overleaf.com/project/69af2969b11615dba3db5570](https://www.overleaf.com/project/69af2969b11615dba3db5570)
-
-- 💬 Ask me about **MERN Stack Project**
-
-- 📫 How to reach me **ashwimmehta107@gmail.com**
-
-- ⚡ Fun fact **I am MERN Stack DEveloper**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/ashwin-mehta-29a701283/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ashwin-mehta-29a701283/" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/ashwinmehta107/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/ashwinmehta107/" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;MERN+Stack+Developer;Learning+Next.js+%26+TypeScript;Turning+Ideas+Into+Reality" alt="Typing SVG" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AshwinMehta107&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/AshwinMehta107?tab=followers">
+    <img src="https://img.shields.io/github/followers/AshwinMehta107?label=Followers&style=for-the-badge&color=blue" alt="Followers" />
+  </a>
+  <a href="https://github.com/AshwinMehta107">
+    <img src="https://img.shields.io/github/stars/AshwinMehta107?style=for-the-badge&color=yellow&label=Stars" alt="GitHub stars" />
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ashwinmehta107&show_icons=true&locale=en&layout=compact" alt="ashwinmehta107" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ashwinmehta107&show_icons=true&locale=en" alt="ashwinmehta107" /></p>
+## 💫 About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=ashwinmehta107&" alt="ashwinmehta107" /></p>
+- 👨‍💻 I'm a Software Engineer passionate about building modern web applications.
+- 🌱 Currently learning **Next.js, TypeScript and advanced backend development**.
+- 🔭 Currently working on **[Prescripto – Doctor Appointment App](https://github.com/AshwinMehta107/Dr-Prescripto-using-MERN-Stack)**.
+- 💡 Interested in Full Stack Development, AI and scalable applications.
+- 🤝 Open to collaborating on interesting projects and opportunities.
+- 💬 Ask me about **React.js, Node.js, Express.js, MongoDB and MERN Stack**.
+- 📫 Reach me at: **ashwimmehta107@gmail.com**
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,mysql,python,cpp,git,github,docker,postman,vscode&perline=9" alt="Tech stack" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://ghstats.dev/api/card?username=AshwinMehta107&theme=tokyonight" alt="GitHub Analytics" width="95%" />
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AshwinMehta107&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="180" />
+</p>
+
+---
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AshwinMehta107&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" width="95%" />
+</p>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<p align="center">
+  <img src="https://readme-stats-theta-sepia.vercel.app/api/activity-graph?username=AshwinMehta107&theme=dark" alt="Contribution Activity Graph" width="100%" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🏥 Prescripto – Doctor Appointment Application
+
+A MERN Stack application for managing doctor appointments.
+
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github)](https://github.com/AshwinMehta107/Dr-Prescripto-using-MERN-Stack)
+
+<!-- Add your next best projects below after confirming their repository names.
+
+### 🛒 E-Commerce Application
+Description: Add your project description here.
+[View Project](YOUR_REPOSITORY_LINK)
+
+### 💻 Portfolio Website
+Description: Add your portfolio description here.
+[View Project](YOUR_REPOSITORY_LINK)
+
+-->
+
+---
+
+## 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=AshwinMehta107&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub Trophies" width="95%" />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ashwin-mehta-29a701283/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/ashwinmehta107/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="mailto:ashwimmehta107@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/AshwinMehta107">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>💻 Code. Create. Learn. Repeat. 🚀</b>
+</p>
+
+<p align="center">
+  ⭐ If you like my work, consider following me and starring my repositories!
+</p>
