@@ -1,0 +1,40 @@
+
+name: GitHub Profile Analytics
+
+on:
+  schedule:
+    - cron: '30 2 * * *'
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-analytics
+  cancel-in-progress: false
+
+jobs:
+  generate-analytics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v6
+
+      - name: Generate GitHub Analytics
+        uses: seijikohara/profile-cards-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: AshwinMehta107
+
+          cards: overview,contributions,momentum,languages,cadence,lifetime,composition,repositories
+
+          layout: split
+          output-dir: assets
+          themes: light,dark
+          palette: blue
+          language-limit: 10
+          commit: true
+          commit-message: "chore: update GitHub profile analytics"
