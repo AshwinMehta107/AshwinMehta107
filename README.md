@@ -1,33 +1,236 @@
-this is my github profile readme (a very basic version ) - i want to add many things like Github analytics  , contribution Activity Graph , total Repos , stars Got , Contribution Streak , Commit Graph , Featured Projects  , and improvise this github readme.md for my profile AshwinMehta107 so that anything is not broken and it looks beautiful  \<h1 align="center">Hi 👋, I'm Ashwin Mehta\</h1>\
-\<h3 align="center">A passionate frontend developer from India\</h3>\
-\
-\<p align="left"> \<img src="https\://komarev.com/ghpvc/?username=ashwinmehta107&label=Profile%20views&color=0e75b6&style=flat" alt="ashwinmehta107" /> \</p>\
-\
-\<p align="left"> \<a href="https\://github.com/ryo-ma/github-profile-trophy">\<img src="https\://github-profile-trophy.vercel.app/?username=ashwinmehta107" alt="ashwinmehta107" />\</a> \</p>\
-\
-\- 🔭 I’m currently working on [Prescripto Doctor App]\(https\://github.com/AshwinMehta107/Dr-Prescripto-using-MERN-Stack)\
-\
-\- 🌱 I’m currently learning \*\*Next.js and TypeScript.js\*\*\
-\
-\- 👨‍💻 All of my projects are available at [https\://www\.overleaf.com/project/69af2969b11615dba3db5570]\(https\://www\.overleaf.com/project/69af2969b11615dba3db5570)\
-\
-\- 💬 Ask me about \*\*MERN Stack Project\*\*\
-\
-\- 📫 How to reach me \*\*ashwimmehta107@gmail.com\*\*\
-\
-\- ⚡ Fun fact \*\*I am MERN Stack DEveloper\*\*\
-\
-\<h3 align="left">Connect with me:\</h3>\
-\<p align="left">\
-\<a href="https\://linkedin.com/in/https\://www\.linkedin.com/in/ashwin-mehta-29a701283/" target="blank">\<img align="center" src="https\://raw\.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https\://www\.linkedin.com/in/ashwin-mehta-29a701283/" height="30" width="40" />\</a>\
-\<a href="https\://www\.leetcode.com/https\://leetcode.com/u/ashwinmehta107/" target="blank">\<img align="center" src="https\://raw\.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https\://leetcode.com/u/ashwinmehta107/" height="30" width="40" />\</a>\
-\</p>\
-\
-\<h3 align="left">Languages and Tools:\</h3>\
-\<p align="left"> \<a href="https\://www\.w3schools.com/css/" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> \</a> \<a href="https\://www\.docker.com/" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> \</a> \<a href="https\://expressjs.com" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> \</a> \<a href="https\://cloud.google.com" target="\_blank" rel="noreferrer"> \<img src="https\://www\.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> \</a> \<a href="https\://git-scm.com/" target="\_blank" rel="noreferrer"> \<img src="https\://www\.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> \</a> \<a href="https\://www\.w3.org/html/" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> \</a> \<a href="https\://developer.mozilla.org/en-US/docs/Web/JavaScript" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> \</a> \<a href="https\://www\.mongodb.com/" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> \</a> \<a href="https\://nextjs.org/" target="\_blank" rel="noreferrer"> \<img src="https\://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> \</a> \<a href="https\://nodejs.org" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> \</a> \<a href="https\://postman.com" target="\_blank" rel="noreferrer"> \<img src="https\://www\.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> \</a> \<a href="https\://www\.python.org" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> \</a> \<a href="https\://reactjs.org/" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> \</a> \<a href="https\://www\.typescriptlang.org/" target="\_blank" rel="noreferrer"> \<img src="https\://raw\.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> \</a> \</p>\
-\
-\<p>\<img align="left" src="https\://github-readme-stats.vercel.app/api/top-langs?username=ashwinmehta107&show_icons=true&locale=en&layout=compact" alt="ashwinmehta107" />\</p>\
-\
-\<p>&nbsp;\<img align="center" src="https\://github-readme-stats.vercel.app/api?username=ashwinmehta107&show_icons=true&locale=en" alt="ashwinmehta107" />\</p>\
-\
-\<p>\<img align="center" src="https\://github-readme-streak-stats.herokuapp.com/?user=ashwinmehta107&" alt="ashwinmehta107" />\</p>\
+
+<h1 align="center">Hi 👋, I'm Ashwin Mehta</h1>
+
+<h3 align="center">
+  🚀 MERN Stack Developer | Next.js Developer | Software Engineer
+</h3>
+
+<p align="center">
+  <b>Code. Create. Innovate.</b>
+</p>
+
+<p align="center">
+  <a href="https://ashwinportfolio-update.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/ashwin-mehta-29a701283/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/Ashwinmehta107/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="mailto:ashwimmehta107@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AshwinMehta107&label=PROFILE%20VIEWS&color=2563eb&style=for-the-badge" alt="Profile views" />
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech in Computer Science & Engineering (AI)
+- 💻 Passionate MERN Stack Developer
+- 🔭 Currently working on Prescripto Doctor Appointment System
+- 🌱 Currently exploring Next.js, TypeScript and Cloud Computing
+- ⚙️ Interested in scalable applications, REST APIs and system design
+- ☁️ Exploring Docker, GitHub Actions, CI/CD and cloud infrastructure
+- 🧠 Solved 300+ problems on LeetCode
+- 🎯 Building secure and production-ready web applications
+- 🚀 Interested in SaaS, AI-powered applications and entrepreneurship
+- 📫 Reach me at: **ashwimmehta107@gmail.com**
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python" alt="JavaScript, TypeScript, Python" />
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,redux,bootstrap,vite" alt="Frontend technologies" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend technologies" />
+</p>
+
+**REST APIs · JWT · Authentication · Authorization · RBAC**
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" alt="Databases" />
+</p>
+
+### Cloud, DevOps & Deployment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=gcp,docker,githubactions,vercel,netlify" alt="Cloud and DevOps" />
+</p>
+
+### Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" alt="Developer tools" />
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg" />
+    <img src="./assets/overview.light.svg" alt="GitHub statistics, repositories, stars and contributions" width="100%" />
+  </picture>
+</p>
+
+---
+
+## 🔥 Contribution Streak & 3D Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
+    <img src="./assets/contributions.light.svg" alt="Current streak, longest streak and contribution calendar" width="100%" />
+  </picture>
+</p>
+
+---
+
+## 📈 Contribution Activity Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/momentum.dark.svg" />
+    <img src="./assets/momentum.light.svg" alt="Contribution activity trend" width="100%" />
+  </picture>
+</p>
+
+---
+
+## 💻 Most Used Programming Languages
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg" />
+    <img src="./assets/languages.light.svg" alt="Programming language statistics" width="100%" />
+  </picture>
+</p>
+
+---
+
+## ⚡ Commit Activity Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cadence.dark.svg" />
+    <img src="./assets/cadence.light.svg" alt="Commit activity by day and hour" width="100%" />
+  </picture>
+</p>
+
+---
+
+## 📅 Contribution History
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/lifetime.dark.svg" />
+    <img src="./assets/lifetime.light.svg" alt="Lifetime contribution history" width="100%" />
+  </picture>
+</p>
+
+---
+
+## 📊 Contribution Breakdown
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/composition.dark.svg" />
+    <img src="./assets/composition.light.svg" alt="Commits, pull requests, issues and reviews" width="100%" />
+  </picture>
+</p>
+
+---
+
+## 🏆 Top Repositories
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories.dark.svg" />
+    <img src="./assets/repositories.light.svg" alt="Top repositories by commit activity" width="100%" />
+  </picture>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Repository |
+|:---|:---|:---:|
+| 🏥 Prescripto | MERN Stack Doctor Appointment System | [View Code](https://github.com/AshwinMehta107/Dr-Prescripto-using-MERN-Stack) |
+| 👨‍💻 Portfolio | Personal developer portfolio | [Live Website](https://ashwinportfolio-update.vercel.app/) |
+| 🍔 Restaurant Website | Restaurant landing page | [View Code](https://github.com/AshwinMehta107/Restaurant-landing-page-cloudcredit-) |
+| 🧠 Quiz Application | Interactive JavaScript quiz | [View Code](https://github.com/AshwinMehta107/quiz-app-by-javascript-cloudcredit-) |
+| 📱 QR Code Reader | QR code reader application | [View Code](https://github.com/AshwinMehta107/QR-code-reader-cloudcredit-) |
+
+<p align="center">
+  <a href="https://github.com/AshwinMehta107?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="All repositories" />
+  </a>
+</p>
+
+---
+
+## 🎯 Current Focus
+
+| Area | Technology |
+|:---|:---|
+| Full Stack Development | MERN Stack |
+| Modern Web Applications | Next.js & TypeScript |
+| Cloud Computing | Google Cloud |
+| DevOps | Docker & GitHub Actions |
+| Deployment | Vercel & Netlify |
+| AI Integration | AI APIs & Intelligent Applications |
+| Problem Solving | Data Structures & Algorithms |
+
+---
+
+## 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ashwin-mehta-29a701283/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/AshwinMehta107">
+    <img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" />
+  </a>
+  <a href="mailto:ashwimmehta107@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="48" alt="Email" />
+  </a>
+</p>
+
+---
+
+<h3 align="center">
+  💡 Turning Ideas Into Real-World Applications
+</h3>
+
+<p align="center">
+  ⭐ If you find my projects useful, consider giving them a star!
+</p>
+
+<p align="center">
+  Made with ❤️ by Ashwin Mehta
+</p>
